@@ -1,0 +1,68 @@
+#-------------------------
+# Operating System Files
+#-------------------------
+
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+#-------------------------
+# Environment Files
+#-------------------------
+# Never version-control these — security risk.
+.env
+
+#-------------------------
+# Composer
+#-------------------------
+vendor/
+composer.phar
+
+#-------------------------
+# Writable (keep structure, ignore contents)
+#-------------------------
+writable/cache/*
+!writable/cache/index.html
+writable/logs/*
+!writable/logs/index.html
+writable/session/*
+!writable/session/index.html
+writable/uploads/*
+!writable/uploads/index.html
+writable/debugbar/*
+!writable/debugbar/index.html
+
+#-------------------------
+# Node / Front-end tooling
+#-------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+
+#-------------------------
+# IDE / Editor
+#-------------------------
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+.settings/
+.project
+.buildpath
+nbproject/
+
+#-------------------------
+# PHPUnit / Tests
+#-------------------------
+.phpunit.cache/
+phpunit.xml

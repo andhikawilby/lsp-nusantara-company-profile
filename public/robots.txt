@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /app/
+Disallow: /system/
+Disallow: /writable/
+
+# Update the Sitemap URL below to match your production domain before deploying
+Sitemap: http://localhost:8080/sitemap.xml
