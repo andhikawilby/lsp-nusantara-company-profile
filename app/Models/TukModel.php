@@ -14,7 +14,7 @@ class TukModel extends Model
 
     protected $allowedFields = [
         'code', 'type', 'name', 'address', 'city',
-        'is_active', 'sort_order',
+        'is_active',
     ];
 
     protected $useTimestamps = true;

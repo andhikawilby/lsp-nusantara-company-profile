@@ -17,7 +17,7 @@ class Tuks extends BaseAdmin
     {
         $q = trim((string) $this->request->getGet('q'));
 
-        $builder = $this->model->orderBy('sort_order', 'ASC')->orderBy('id', 'ASC');
+        $builder = $this->model->orderBy('name', 'ASC');
         if ($q !== '') {
             $builder->groupStart()
                 ->like('name', $q)
@@ -79,7 +79,6 @@ class Tuks extends BaseAdmin
             'address'    => trim((string) $this->request->getPost('address')),
             'city'       => trim((string) $this->request->getPost('city')) ?: null,
             'is_active'  => $this->request->getPost('is_active') ? 1 : 0,
-            'sort_order' => (int) $this->request->getPost('sort_order'),
         ];
 
         $ok = $id ? $this->model->update($id, $data) : $this->model->insert($data, false);
